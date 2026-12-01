@@ -1,0 +1,283 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "lab-04-auth",
+    "collectionId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+    "dateExported": "2026-12-01T17:02:45.515Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "c7a7ffe0-869b-4997-8373-57c3151e8bce",
+            "colId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+            "containerId": "",
+            "name": "create admin",
+            "url": "http://127.0.0.1:5000/api/auth/register",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2026-11-24T00:55:04.192Z",
+            "modified": "2026-11-24T00:55:04.192Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"danifrutis\",",
+                    "  \"password\": \"qwertyuiop\",",
+                    "  \"role\": \"admin\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "e8f166d1-e8da-48a2-8c89-481867f4aa9f",
+            "colId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+            "containerId": "",
+            "name": "create user",
+            "url": "http://127.0.0.1:5000/api/auth/register",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-11-24T00:56:47.316Z",
+            "modified": "2026-11-24T00:56:47.316Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"mystictiger!\",",
+                    "  \"password\": \"sanriolover123\",",
+                    "  \"role\": \"user\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "1db9144c-ac02-48b4-b12e-2a865a71ad53",
+            "colId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+            "containerId": "",
+            "name": "login(generates token)",
+            "url": "http://127.0.0.1:5000/api/auth/login",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2026-11-24T00:58:46.806Z",
+            "modified": "2026-11-24T00:58:46.807Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"mystictiger!\",",
+                    "  \"password\": \"sanriolover123\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "984058c6-271a-4489-a3aa-a44d430bbc22",
+            "colId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+            "containerId": "",
+            "name": "profile with token",
+            "url": "http://127.0.0.1:5000/api/auth/profile",
+            "method": "GET",
+            "sortNum": 35000,
+            "created": "2026-11-24T01:02:01.153Z",
+            "modified": "2026-11-24T01:02:01.153Z",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6Im15c3RpY3RpZ2VyISIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzk2MTQwMjM1LCJleHAiOjE3OTYxNDM4MzV9.KKJBxXSFzMLZmh-1lLr4WE0_5RzBOERtDlAJOTGoGbM"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Accept",
+                    "value": "*/*",
+                    "isDisabled": true
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6Im15c3RpY3RpZ2VyISIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzk2MTQwMjM1LCJleHAiOjE3OTYxNDM4MzV9.KKJBxXSFzMLZmh-1lLr4WE0_5RzBOERtDlAJOTGoGbM"
+            }
+        },
+        {
+            "_id": "71b52b93-bb99-40c6-a60a-72a93b39d7b8",
+            "colId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+            "containerId": "",
+            "name": "profile without token",
+            "url": "http://127.0.0.1:5000/api/auth/profile",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2026-11-24T01:00:31.072Z",
+            "modified": "2026-11-24T01:00:31.073Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer "
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ]
+        },
+        {
+            "_id": "56a20ff2-7012-42eb-b0c7-7748e199f764",
+            "colId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+            "containerId": "",
+            "name": "admin login",
+            "url": "http://127.0.0.1:5000/api/auth/login",
+            "method": "POST",
+            "sortNum": 55000,
+            "created": "2026-11-24T01:07:36.968Z",
+            "modified": "2026-11-24T01:07:36.969Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"danifrutis\",",
+                    "  \"password\": \"qwertyuiop\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "01d50f5b-d7e0-4190-aaf5-6bcbd6cf4363",
+            "colId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+            "containerId": "",
+            "name": "admin login with admin token",
+            "url": "http://127.0.0.1:5000/api/admin/system-stats",
+            "method": "GET",
+            "sortNum": 62500,
+            "created": "2026-11-24T01:14:24.955Z",
+            "modified": "2026-11-24T01:14:24.956Z",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImRhbmlmcnV0aXMiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTYxNDAxNTUsImV4cCI6MTc5NjE0Mzc1NX0.2Dr1FOPLV0sY4fDh4G_CP321v8e_SPDRBwq-PALCqp8"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Accept",
+                    "value": "application/json",
+                    "isDisabled": true
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImRhbmlmcnV0aXMiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTYxNDAxNTUsImV4cCI6MTc5NjE0Mzc1NX0.2Dr1FOPLV0sY4fDh4G_CP321v8e_SPDRBwq-PALCqp8"
+            }
+        },
+        {
+            "_id": "ca957889-6624-4547-bf3c-06b06fa2c2c1",
+            "colId": "415c9a3a-6a47-4502-9462-1fb1ad0db0d3",
+            "containerId": "",
+            "name": "admin access with user token",
+            "url": "http://127.0.0.1:5000/api/admin/system-stats",
+            "method": "GET",
+            "sortNum": 140000,
+            "created": "2026-12-01T15:53:24.716Z",
+            "modified": "2026-12-01T15:53:24.723Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6Im15c3RpY3RpZ2VyISIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzk2MTQwNTMzLCJleHAiOjE3OTYxNDQxMzN9.vrQnqhBpiQODdIvSqUI1vCAJKd1qkrMt8COrph9dGMg"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6Im15c3RpY3RpZ2VyISIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzk2MTQwNTMzLCJleHAiOjE3OTYxNDQxMzN9.vrQnqhBpiQODdIvSqUI1vCAJKd1qkrMt8COrph9dGMg"
+            }
+        }
+    ],
+    "ref": "zELWCt_lIy86xnMx5-LUaBuCDSBWkcua2uf0PNE5jaRlWlhixOQh7NZa3OAq-bAI9-nf1YCL5kj_rbEcAr-QnA"
+}
