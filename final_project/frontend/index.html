@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Workout Tracker</h1>
+  </header>
+
+  <section id="login-section">
+    <h2>Login to access your workouts</h2>
+    <form id ="login-form">
+        <label for="login-username">Username:</label><br>
+        <input type="text" id="login-username" name="username" required><br>
+        <br>
+        <label for="login-password">Password:</label><br>
+        <input type="password" id="login-password" name="password" required><br>
+        <br>
+        <button type="submit">Log in</button>
+    </form>
+     <p>Don't have an account? <button type="button" id="register-btn">Sign up</button></p>
+  </section>
+
+
+  <section id="register-section" class="hide-section">
+    <h2>Register a new account</h2>
+    <form id ="register-form">
+        <label for="register-username">Username:</label><br>
+        <input type="text" id="register-username" name="username" required><br>
+        <br>
+        <label for="register-password">Password:</label><br>
+        <input type="password" id="register-password" name="password" required><br>
+        <br>
+        <button type="submit">Create Account</button>
+    </form>
+    <p>Already have an account? <button type="button" id="login-btn">Login</button></p>
+  </section>
+
+  <section id="dashboard-section" class="hide-section">
+    <div>
+      <span>Username: <span id="profile-username"></span>  &nbsp; </span> 
+      <span>Role: <span id ="profile-role"></span></span>  &nbsp;
+      <button type="button" id="logout-btn">Logout</button>
+    </div>
+
+
+      <form id="add-workout-form" class="hide-section">
+        <label for="add-title">Title:</label>
+        <input type="text" id="add-title" name="title" required>
+        <br>
+        <br>
+        <label for="add-date">Date:</label>
+        <input type="text" id="add-date" name="date" required>
+        <br>
+        <br>
+        <label for="add-exercise">Exercise(s):</label>
+        <input type="text" id="add-exercise" name="exercise" required>
+        <br>
+        <br>
+        <label for="add-duration">Duration(minutes):</label>
+        <input type="number" id="add-duration" name="duration" required>
+        <br>
+        <br>
+        <button type="submit" id="save-btn">Save changes</button>
+        <button type="submit" id="cancel-btn">Cancel</button>
+
+        
+      </form>
+      <div id="workout-list">
+        <h2>Workouts</h2>
+        <button type="submit" id="create-workout">
+        Add workout
+      </button>
+        <ul id="workout-items"></ul>
+    </div>
+    </div>
+  </section>
+  
+  <script src="app.js"></script>
+  <footer> &copy; Workout Tracker Adriana Valencia 2026</footer>
+</body>
+</html>

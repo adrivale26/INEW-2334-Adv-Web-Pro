@@ -1,0 +1,414 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "final_project",
+    "collectionId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+    "dateExported": "2026-12-08T00:09:09.876Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "005e5b4e-e0e1-4236-a5e2-c960f78b6138",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "register user",
+            "url": "http://127.0.0.1:5000/api/auth/register",
+            "method": "POST",
+            "sortNum": 120000,
+            "created": "2026-12-01T22:07:45.696Z",
+            "modified": "2026-12-01T22:07:45.697Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"its.just.dani\",",
+                    "  \"password\": \"cinnamoroll!!\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "c6052c00-75be-4909-a3d5-e9ee130d3a6e",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "user login ",
+            "url": "http://127.0.0.1:5000/api/auth/login",
+            "method": "POST",
+            "sortNum": 122500,
+            "created": "2026-12-02T00:45:50.679Z",
+            "modified": "2026-12-02T00:45:50.680Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"its.just.dani\",",
+                    "  \"password\": \"cinnamoroll!!\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "9d5dcb98-4567-4bf2-b47f-a569ed721cf6",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "add workout",
+            "url": "http://127.0.0.1:5000/api/workouts",
+            "method": "POST",
+            "sortNum": 123750,
+            "created": "2026-12-02T00:46:31.979Z",
+            "modified": "2026-12-02T00:46:31.979Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3NTgyNX0.JdG85-3orH35EGagXmVrgH58K-cWEn1ImJrfClQRaxY"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"title\": \"Glute Workout\",",
+                    "  \"exercise\": \"Hip Thrusts, Squats, Lunges, Romanian Deadlifts\",",
+                    "  \"date\": \"12-07-2026\",",
+                    "  \"duration\": 45",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3NTgyNX0.JdG85-3orH35EGagXmVrgH58K-cWEn1ImJrfClQRaxY"
+            }
+        },
+        {
+            "_id": "c29a3455-1a83-4e06-8cf4-5f6612f935d6",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "user access to their workouts",
+            "url": "http://127.0.0.1:5000/api/workouts",
+            "method": "GET",
+            "sortNum": 124375,
+            "created": "2026-12-02T01:53:24.825Z",
+            "modified": "2026-12-02T01:53:24.826Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3NTgyNX0.JdG85-3orH35EGagXmVrgH58K-cWEn1ImJrfClQRaxY"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3NTgyNX0.JdG85-3orH35EGagXmVrgH58K-cWEn1ImJrfClQRaxY"
+            }
+        },
+        {
+            "_id": "cd565d99-ab08-4d63-b0a1-1d3527da1712",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "register admin",
+            "url": "http://127.0.0.1:5000/api/auth/register",
+            "method": "POST",
+            "sortNum": 125000,
+            "created": "2026-12-02T00:52:14.205Z",
+            "modified": "2026-12-02T00:52:14.205Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"ana_x0x0\",",
+                    "  \"password\": \"ilovesanrio04\",",
+                    "  \"role\": \"admin\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "9aae47f8-6ecf-45ff-a2bb-d2e79881e9f5",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "admin login",
+            "url": "http://127.0.0.1:5000/api/auth/login",
+            "method": "POST",
+            "sortNum": 160000,
+            "created": "2026-12-02T00:55:30.753Z",
+            "modified": "2026-12-02T00:55:30.753Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"username\": \"ana_x0x0\",",
+                    "  \"password\": \"ilovesanrio04\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "1fc32acd-74b6-4996-8ce5-c04ca31841c9",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "add admin workout",
+            "url": "http://127.0.0.1:5000/api/workouts",
+            "method": "POST",
+            "sortNum": 165000,
+            "created": "2026-12-02T01:07:33.888Z",
+            "modified": "2026-12-02T01:07:33.889Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6ImFuYV94MHgwIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzk2Njc2NjkwfQ.85kBdhKPGd86welcjfSjYm6G1UdwS0bwZbynQskj2os"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"title\": \"Lower Body\",",
+                    "  \"date\": \"11-15-2026\",",
+                    "  \"exercise\": \"Deadlifts, Calf Raises, Sumo Squats, Hip Abductions\",",
+                    "  \"duration\": 70",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6ImFuYV94MHgwIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzk2Njc2NjkwfQ.85kBdhKPGd86welcjfSjYm6G1UdwS0bwZbynQskj2os"
+            }
+        },
+        {
+            "_id": "ce45f7d1-48e3-4b9b-8568-0c9f1d852f38",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "admin access to all workouts",
+            "url": "http://127.0.0.1:5000/api/workouts",
+            "method": "GET",
+            "sortNum": 170000,
+            "created": "2026-12-02T00:57:19.892Z",
+            "modified": "2026-12-02T00:57:19.893Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6ImFuYV94MHgwIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzk2Njc2NjkwfQ.85kBdhKPGd86welcjfSjYm6G1UdwS0bwZbynQskj2os"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6ImFuYV94MHgwIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzk2Njc2NjkwfQ.85kBdhKPGd86welcjfSjYm6G1UdwS0bwZbynQskj2os"
+            }
+        },
+        {
+            "_id": "23134dd1-3536-446c-a8e5-016eef69f8d1",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "update user workout",
+            "url": "http://127.0.0.1:5000/api/workouts/4",
+            "method": "PUT",
+            "sortNum": 210000,
+            "created": "2026-12-02T02:46:06.064Z",
+            "modified": "2026-12-02T02:46:06.072Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3NTgyNX0.JdG85-3orH35EGagXmVrgH58K-cWEn1ImJrfClQRaxY"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{ ",
+                    "  \"title\": \"Ab Workout\",",
+                    "  \"exercise\": \"Side Plank, Hollow Body Hold, Leg Raises, Reverse Rrunches\",",
+                    "  \"duration\": 35,",
+                    "  \"date\": \"11-28-2026\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3NTgyNX0.JdG85-3orH35EGagXmVrgH58K-cWEn1ImJrfClQRaxY"
+            }
+        },
+        {
+            "_id": "5a038f30-7b48-4ce4-ad39-de8bd5ae8dce",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "profile",
+            "url": "http://127.0.0.1:5000/api/auth/profile",
+            "method": "GET",
+            "sortNum": 220000,
+            "created": "2026-12-05T03:13:57.139Z",
+            "modified": "2026-12-05T03:13:57.141Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3NTgyNX0.JdG85-3orH35EGagXmVrgH58K-cWEn1ImJrfClQRaxY"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3NTgyNX0.JdG85-3orH35EGagXmVrgH58K-cWEn1ImJrfClQRaxY"
+            }
+        },
+        {
+            "_id": "f69a7ade-ed5a-448e-9141-6b3fb61ff8dc",
+            "colId": "44348c07-15c8-468c-bdeb-e0dc2b769867",
+            "containerId": "",
+            "name": "update admin using user token error",
+            "url": "http://127.0.0.1:5000/api/workouts/9",
+            "method": "PUT",
+            "sortNum": 250000,
+            "created": "2026-12-07T20:44:29.798Z",
+            "modified": "2026-12-07T20:44:29.799Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3OTQ1MH0.AeI1Qmdlx1s3U4KsG_LfblGydfAjGcKsWS1bKyvtdw0"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{ ",
+                    "  \"title\": \"Lower Body\",",
+                    "  \"exercise\": \"Deadlifts, Calf Raises, Sumo Squats, Hip Abductions\",",
+                    "  \"duration\": 80,",
+                    "  \"date\": \"11-16-2026\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6Iml0cy5qdXN0LmRhbmkiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5NjY3OTQ1MH0.AeI1Qmdlx1s3U4KsG_LfblGydfAjGcKsWS1bKyvtdw0"
+            }
+        }
+    ],
+    "ref": "hc0-1PpkYgX2KiPw93v2cEp47ta3WjXSTH8hH65X3Kumyx3Ba76rTDTQ2Ju3s-Q4HnU3GlOESBqjSiL2ci5-Mw"
+}

@@ -1,0 +1,166 @@
+body {
+    background-color: #F2F2F2;
+}
+
+h1, h2, footer{
+    text-align: center;
+}
+
+/* use .hide-section to hide each section*/
+.hide-section {
+    display: none;
+}
+
+footer {
+    padding: 20px;
+}
+/* login section + register section */
+#login-section, #register-section {
+    text-align: center;
+    background-color: lightgray;
+    max-width:380px;
+    margin: 30px auto; 
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+
+}
+#login-form input {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 70%;
+    margin: 3px;
+    padding: 5px;
+}
+
+#register-form input {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 70%;
+    margin: 3px;
+    padding: 5px;
+}
+
+#login-section button {
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#login-section button:hover {
+    background-color: lightsteelblue;
+}
+
+#register-section button {
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#register-section button:hover {
+     background-color: lightsteelblue;
+}
+
+#register-section p {
+    text-align: center;
+}
+
+#logout-btn:hover {
+    background-color: #fff;
+}
+#logout-btn {
+    border-radius: 8px;
+    border: none;
+    background-color: lightsteelblue;
+    padding: 5px;
+    display: block;
+    margin-left: auto;
+}
+
+/* add workout section */
+#add-workout-form {
+    max-width: 380px;
+    margin: 30px auto; 
+    text-align: center; 
+    padding: 10px;
+    background-color: lightgray;
+    border-radius: 8px;
+}
+
+#add-workout-form label {
+    display: inline-block;
+    width: 150px;
+    text-align: center;
+
+}
+
+#add-workout-form input {
+   width: 100%;
+   box-sizing: border-box;
+   padding: 3px;
+   margin: 5px 0 10px;
+   border: 1px solid #ccc;
+   border-radius: 5px;
+}
+
+#add-workout-form button {
+    background-color: lightsteelblue;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+#add-workout-form button:hover{
+    background-color: #fff;
+}
+
+/* workout section */
+.card ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    
+}
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 24px;
+    text-align: left;
+}
+
+#workout-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.card button {
+    background-color: lightsteelblue;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.card button:hover {
+    background: #f9fafb;
+}
+
+#create-workout {
+    display: block;
+    margin: 16px auto 24px;  
+    border-radius: 8px;
+    background-color: lightsteelblue;
+    border: none;
+    padding: 5px;
+}
+#create-workout:hover {
+    background: #fff;
+}
+
+span {
+    font-weight: bold;
+}
+
