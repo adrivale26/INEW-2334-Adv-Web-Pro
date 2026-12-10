@@ -18,5 +18,8 @@ Endpoints are tested using ThunderClient
 ```bash
 python app.py or python3 app.py
 ```
+### Adding Task 
+POST  `/api/tasks`<br>
 Example Payload: <br>
 {"title": "Go shopping" ,"priority": "low", "completed": "true" , "due_date": "2026-10-20"}
+
