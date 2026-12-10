@@ -7,4 +7,4 @@ __pycache__/
 *.pycs
 
 .DS_Store
-.venv/
+.venv/.DS_Store
