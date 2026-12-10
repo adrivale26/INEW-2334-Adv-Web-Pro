@@ -1,5 +1,5 @@
 ## Lab 2: API Testing, Validation & Error Handling
-A Flask REST API for managing a to-do list. This app allows users to Read, Create, Update, and Delete their tasks.
+A Flask REST API for managing a to-do list. This app allows users to Read, Create, Update, and Delete their tasks while handling errors. 
 
 ## Endpoints
 
