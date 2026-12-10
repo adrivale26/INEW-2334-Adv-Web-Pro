@@ -20,8 +20,21 @@
 ├── lab-03-ORM
 ├── lab-04-auth
 ├── midterm-api
+├── .gitignore
 └── README.MD
 ```
+## Labs and Projects Descriptions<br>
+- [Lab 1 Routing](lab-01-routing): Flask basics: defining routes, handling HTTP methods, and returning responses. 
+
+- [Lab 2 Testing](lab-02-testing): Writing and running tests for the a tasks app and its endpoints.
+
+- [Lab 3 ORM](lab-03-ORM): Defining the department and employees models and performing CRUD operations with Flask-SQLAlchemy and SQLite. <br>
+
+- [Lab 4 Authentication](lab-04-auth): Authentication and protected routes using JWT. <br>
+- [Midterm API](midterm-api): A RESTful API for creating, reading, updating, and deleting beauty product inventory. <br>
+
+- [Full Stack Project](final_project): A full stack project combining routing, database models, authentication and fronend to create a workout tracker app. <br>
+
 
 
 ## Getting Started
@@ -39,7 +52,7 @@
    venv\Scripts\activate         # Windows
    ```
  
-3. **Install dependencies** (from inside the subfolder you want to run)
+3. **Install dependencies** 
    ```bash
    pip install -r requirements.txt
    ```
