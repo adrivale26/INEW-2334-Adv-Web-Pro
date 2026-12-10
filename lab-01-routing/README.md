@@ -1,6 +1,10 @@
 ## Lab 1: Flask Routing & JSON Payloads
 A small Flask REST API that manages a list of fruits. The app focuses on routing basics: HTTP methods, URL parameters, JSON responses and status codes.
 
+## Tech Stack
+- Python
+- Flask
+
 
 ## Endpoints
 
