@@ -1,0 +1,165 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "lab-02-testing",
+    "collectionId": "0adbcf6e-7e9f-4f8c-81fe-c120ba421061",
+    "dateExported": "2026-12-10T02:12:27.562Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "220b065d-75bc-4bd7-a34f-0644a3d0d938",
+            "colId": "0adbcf6e-7e9f-4f8c-81fe-c120ba421061",
+            "containerId": "",
+            "name": "Get Tasks",
+            "url": "http://127.0.0.1:5003/api/tasks",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-12-10T02:01:54.423Z",
+            "modified": "2026-12-10T02:01:54.424Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ]
+        },
+        {
+            "_id": "783914c4-8b92-4619-a7ce-47828be4a422",
+            "colId": "0adbcf6e-7e9f-4f8c-81fe-c120ba421061",
+            "containerId": "",
+            "name": "Get Single Task",
+            "url": "http://127.0.0.1:5003/api/tasks/4",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-10T02:03:47.041Z",
+            "modified": "2026-12-10T02:03:47.042Z",
+            "headers": []
+        },
+        {
+            "_id": "7c2742d0-f06f-445c-ace3-8afce7a15124",
+            "colId": "0adbcf6e-7e9f-4f8c-81fe-c120ba421061",
+            "containerId": "",
+            "name": "Post Task",
+            "url": "http://127.0.0.1:5003/api/tasks",
+            "method": "POST",
+            "sortNum": 40000,
+            "created": "2026-12-10T02:03:55.104Z",
+            "modified": "2026-12-10T02:03:55.105Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"title\": \"Finish final assignment\",",
+                    "  \"priority\": \"high\",",
+                    "  \"completed\": \"False\" , ",
+                    "  \"due_date\": \"2026-12-07\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "87d1072f-1071-4a6a-9282-83341a8d17c3",
+            "colId": "0adbcf6e-7e9f-4f8c-81fe-c120ba421061",
+            "containerId": "",
+            "name": "Update Task",
+            "url": "http://127.0.0.1:5003/api/tasks/5",
+            "method": "PUT",
+            "sortNum": 50000,
+            "created": "2026-12-10T02:04:02.764Z",
+            "modified": "2026-12-10T02:04:02.769Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"title\": \"Finish final assignment\",",
+                    "  \"priority\": \"high\",",
+                    "  \"completed\": \"True\" , ",
+                    "  \"due_date\": \"2026-12-07\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "07f9968c-e5b4-4c62-8238-4cc9559d5978",
+            "colId": "0adbcf6e-7e9f-4f8c-81fe-c120ba421061",
+            "containerId": "",
+            "name": "Delete Task",
+            "url": "http://127.0.0.1:5003/api/tasks/1",
+            "method": "DELETE",
+            "sortNum": 60000,
+            "created": "2026-12-10T02:04:09.650Z",
+            "modified": "2026-12-10T02:04:09.650Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "43c5dae9-b347-431e-961b-3fa1a8059303",
+            "colId": "0adbcf6e-7e9f-4f8c-81fe-c120ba421061",
+            "containerId": "",
+            "name": "Get Task By Filtering",
+            "url": "http://127.0.0.1:5003/api/tasks?priority=low",
+            "method": "GET",
+            "sortNum": 70000,
+            "created": "2026-12-10T02:09:10.023Z",
+            "modified": "2026-12-10T02:09:10.024Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "params": [
+                {
+                    "name": "priority",
+                    "value": "low",
+                    "isPath": false
+                }
+            ]
+        }
+    ],
+    "ref": "Vd1TfbZQ3EKtzEKth_KPW3tswc5ZeCN-lkjW1hlmZDUU2GD3J7K6BetXcPMGP4ReXQn7q5ZptvMb1b_q_DP8ew"
+}
