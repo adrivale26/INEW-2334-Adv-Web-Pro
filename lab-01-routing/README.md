@@ -21,6 +21,7 @@ A small Flask REST API that manages a list of fruits. The app focuses on routing
 ```bash
 python app.py or python3 app.py
 ```
-
+### Adding an Item <br>
+POST  `/api/fruits` <br>
 Example Payload: <br>
 {"name": "Oranges", "price": 2.25}
