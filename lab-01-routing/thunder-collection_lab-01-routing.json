@@ -2,7 +2,7 @@
     "clientName": "Thunder Client",
     "collectionName": "lab-01-routing",
     "collectionId": "6dd74b6d-5e1f-45d3-8dd2-4ac1e57939cf",
-    "dateExported": "2026-12-10T00:33:02.761Z",
+    "dateExported": "2026-12-10T02:17:31.232Z",
     "version": "1.4",
     "folders": [],
     "requests": [
@@ -55,7 +55,43 @@
             "created": "2026-12-10T00:32:02.670Z",
             "modified": "2026-12-10T00:32:02.671Z",
             "headers": []
+        },
+        {
+            "_id": "6f5dbe5d-db6c-4dd7-aa9d-27f81c9a1002",
+            "colId": "6dd74b6d-5e1f-45d3-8dd2-4ac1e57939cf",
+            "containerId": "",
+            "name": "Add Item",
+            "url": "http://127.0.0.1:5000/api/fruits",
+            "method": "POST",
+            "sortNum": 50000,
+            "created": "2026-12-10T02:15:48.804Z",
+            "modified": "2026-12-10T02:15:48.804Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"name\": \"Dragonfruit\",",
+                    "  \"price\": 5.00",
+                    "}"
+                ],
+                "form": []
+            }
         }
     ],
-    "ref": "HRl_rMKyA-13oClfIL7DV1F88G0wPasuoRtHGdUuMJC16NL8i8UVIf5W20_XQv1zHaGKtv12joKfhPTf_W_BJQ"
+    "ref": "HRl_rMKyA-13oClfIL7DV2dH5cuJT113ZY1QoZoooXkWZp9g7swRM2RPMAkmYl8ZOFEdYUP9AZzi-83WP15NCw"
 }
