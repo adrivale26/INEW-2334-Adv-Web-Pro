@@ -1,0 +1,61 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "lab-01-routing",
+    "collectionId": "6dd74b6d-5e1f-45d3-8dd2-4ac1e57939cf",
+    "dateExported": "2026-12-10T00:33:02.761Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "76c38cab-169c-4258-99e3-84b42cd4a678",
+            "colId": "6dd74b6d-5e1f-45d3-8dd2-4ac1e57939cf",
+            "containerId": "",
+            "name": "Get Status and Version",
+            "url": "http://127.0.0.1:5000/api/status",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-12-10T00:29:11.907Z",
+            "modified": "2026-12-10T00:29:11.908Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ]
+        },
+        {
+            "_id": "26638fb2-f0e8-4bc3-9fac-74164eb28949",
+            "colId": "6dd74b6d-5e1f-45d3-8dd2-4ac1e57939cf",
+            "containerId": "",
+            "name": "Get Items and Total Count",
+            "url": "http://127.0.0.1:5000/api/fruits",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-10T00:31:18.851Z",
+            "modified": "2026-12-10T00:31:18.851Z",
+            "headers": []
+        },
+        {
+            "_id": "a234f298-d650-43bc-8135-37b61f6ff464",
+            "colId": "6dd74b6d-5e1f-45d3-8dd2-4ac1e57939cf",
+            "containerId": "",
+            "name": "Get a Single Item",
+            "url": "http://127.0.0.1:5000/api/fruits/2",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2026-12-10T00:32:02.670Z",
+            "modified": "2026-12-10T00:32:02.671Z",
+            "headers": []
+        }
+    ],
+    "ref": "HRl_rMKyA-13oClfIL7DV1F88G0wPasuoRtHGdUuMJC16NL8i8UVIf5W20_XQv1zHaGKtv12joKfhPTf_W_BJQ"
+}
